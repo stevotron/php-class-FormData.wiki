@@ -1,3 +1,7 @@
+### Examples
+Complete example  
+Select options  
+
 ### Methods
 checkField  
 checkGet  
