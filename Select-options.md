@@ -35,7 +35,7 @@ This example demostrates two ways of declaring select options and is included in
           [
              'type'     => 'select',
              'label'    => 'Options declared as an array, gives more possibilities with layout',
-             'id'       => 'colour',
+             'id'       => 'arrays',
              'required' => '1',
              'option'   => [
                 // ... or as a sub array with two elements
