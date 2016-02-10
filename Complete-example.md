@@ -1,4 +1,4 @@
-The following script is a single page that will create fields, output a form, check POSTed data and set custom errors.
+The following script is a single page that will demonstrate key featiures of the class. It is included in the download.
 
     <?php
 
