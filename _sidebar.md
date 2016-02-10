@@ -1,5 +1,5 @@
 ### Examples
-Complete example  
+[Complete example](https://github.com/prcd/php-class-FormData/wiki/Complete-example)  
 Select options  
 
 ### Methods
