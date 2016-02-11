@@ -1,4 +1,4 @@
-The following script is a single page that will demonstrate key featiures of the class. It is included in the download.
+The following script is a single page that will demonstrate key features of the class. It's included in the download.
 ```php
 <?php
 
