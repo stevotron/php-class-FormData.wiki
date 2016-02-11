@@ -6,7 +6,7 @@ The following script is a single page that will demonstrate key features of the 
 error_reporting(E_ALL & ~E_NOTICE);
 
 // include the class file
-include __DIR__.'/../class/FormData.php';
+include __DIR__.'/../FormData/FormData.php';
 $FormData  = new FormData();
 
 try {
