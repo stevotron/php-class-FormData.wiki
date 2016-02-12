@@ -1,4 +1,4 @@
-Here's how to do further checks on submitted data and generate custom errors. It's included in the download.
+Here's how to do further checks on submitted data and generate custom errors. This file is included in the download.
 ```php
 <?php
 
