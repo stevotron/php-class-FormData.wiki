@@ -21,7 +21,7 @@ If there are no errors, `false` is returned.
 If `$html_ready` is `false` an object is returned, keys will be field name and values will be a user friendly description of each error. Only fields with errors are returned. For example,
 
 ```
-Object (
+Object(
    first-name => First name is required,
    surname    => Surname must be less than 25 characters
 )
