@@ -61,14 +61,14 @@ try {
 
       // perform further, custom checks on submitted data
       if (!$FormData->hasError('first-name')) {
-         $submitted = $FormData->getField('first-name', 'value_clean');
+         $submitted = $FormData->getClean('first-name');
          if (strtolower($submitted) == 'paul') {
             $FormData->setError('first-name', 'Sorry, no-one called Paul is allowed', false);
          }
       }
 
       // assign an error to a field without generating a message - for example...
-      if ($FormData->getField('colour', 'value_clean') == '2' && $FormData->getField('ok', 'value_clean') == 'no') {
+      if ($FormData->getClean('colour') == '2' && $FormData->getClean('ok') == 'no') {
          $FormData->setError('colour');// ... this field will be highlighted as having an error but no message will be logged, the next line will create the message for both fields
          $FormData->setError('ok', 'If your favourite colour is yellow then you must be OK', false);
       }
@@ -90,10 +90,10 @@ try {
          // there were no errors so the information can be processed
 
          // example of extracting data from the object
-         $data['first-name'] = $FormData->getField('first-name', 'value_clean');
-         $data['surname']    = $FormData->getField('surname', 'value_clean');
-         $data['colour']     = $FormData->getField('colour', 'value_clean');
-         $data['ok']         = $FormData->getField('ok', 'value_clean');
+         $data['first-name'] = $FormData->getClean('first-name');
+         $data['surname']    = $FormData->getClean('surname');
+         $data['colour']     = $FormData->getClean('colour');
+         $data['ok']         = $FormData->getClean('ok');
 
          // just as an example, prepare the data for a confirmation message
          $form_report  = '<div class="alert alert-success" role="alert"><h4>Form report: Success!</h4><p>First name: '.htmlspecialchars($data['first-name']).'<br />Surname: ';
