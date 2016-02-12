@@ -101,7 +101,7 @@ catch (Exception $e) {
 </head>
 <body>
 <div class="container">
-	<h1>FormData: Complete example</h1>
+	<h1>FormData: Custom errors</h1>
 	<hr />
 <?php if ($form_report) echo $form_report; ?>
 	<form action="#" method="post">
