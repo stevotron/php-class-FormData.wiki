@@ -6,7 +6,7 @@ $FormData->getErrorList($html_ready);
 ### Inputs
 
 `$html_ready` *optional*
-* Boolean, defaults to `false` determines if an object is returned or an HTML string
+* Boolean, defaults to `false`. Determines if an object is returned or an HTML string.
 
 
 ### Description
