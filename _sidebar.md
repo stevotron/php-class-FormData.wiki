@@ -4,17 +4,17 @@
 [[Custom Errors|custom-errors]]  
 
 ### Methods
-checkField()  
-checkGet()  
-checkPost()  
-getClean()  
-getErrorList()  
-getField()  
-hasError()  
-returnHtml()  
-returnHtmlGroup()  
-returnHtmlInput()  
-returnHtmlLabel()  
-setError()  
-setField()  
-setFields()  
+[[checkField()|checkField()]]  
+[[checkGet()|checkGet()]]  
+[[checkPost()|checkPost()]]  
+[[getClean()|getClean()]]  
+[[getErrorList()|getErrorList()]]  
+[[getField()|getField()]]  
+[[hasError()|hasError()]]  
+[[returnHtml()|returnHtml()]]  
+[[returnHtmlGroup()|returnHtmlGroup()]]  
+[[returnHtmlInput()|returnHtmlInput()]]  
+[[returnHtmlLabel()|returnHtmlLabel()]]  
+[[setError()|setError()]]  
+[[setField()|setField()]]  
+[[setFields()|setFields()]]  
