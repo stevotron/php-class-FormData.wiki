@@ -59,7 +59,7 @@ try {
 		if ($FormData->hasError()) {
 			// there was some errors - handle them here
 
-			// an object listing all error fields with user friendly messages can be obtained as follows
+			// an object containing all error fields with user friendly messages can be obtained as follows
 			$error_obj = $FormData->getErrorList();
 
 			// an HTML ready list of error messages (separated with '<br />') can be obtained as follows
