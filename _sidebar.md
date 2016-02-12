@@ -1,6 +1,7 @@
 ### Examples
-[Complete example](https://github.com/prcd/php-class-FormData/wiki/Complete-example)  
-[Select options](https://github.com/prcd/php-class-FormData/wiki/Select-options)  
+[[Basic example|basic-example]]  
+[[Select options|select-options]]  
+[[Custom Errors|custom-errors]]  
 
 ### Methods
 checkField()  
