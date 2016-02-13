@@ -3,27 +3,27 @@ $FormData->getClean($name);
 ```
 
 
-### Inputs
+# Inputs
 
 `$name` *required*
 * The field name as set with [[setField()|setField()]] or [[setFields()|setFields()]]
 
 
-### Description
+# Description
 
 Returns the cleaned value, only available after checking has taken place.
 
 
-### Returns
+# Returns
 
 A string, the same as `$FormData->getField($name, 'value_clean')`.
 
 
-### Exceptions
+# Exceptions
 
 Will throw an exception if field `$name` has not been set.
 
 
-### Notes
+# Notes
 
 See [[getField()|getField()]] for details on retrieving other field parameters.
