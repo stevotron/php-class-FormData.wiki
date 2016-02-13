@@ -3,7 +3,7 @@ $FormData->checkField($name, $input);
 ```
 
 
-### Inputs
+# Inputs
 
 `$name` *required*
 * The field name as set with [[setField()|setField()]] or [[setFields()|setFields()]]
@@ -12,7 +12,7 @@ $FormData->checkField($name, $input);
 * The submitted value to check
 
 
-### Description
+# Description
 
 Checks that `$input` is valid for field `$name`.
 
@@ -22,16 +22,16 @@ Adds/updates parameters to field object, `value` and `value_clean`.
 `value_clean` is cleaned value (cleaning depends on field type, for example whitespace is trimmed)  
 
 
-### Returns
+# Returns
 
 If `$input` is invalid a user friendly message explaining the error is returned, otherwise `false` is returned.  Error messages are also stored in the class for retrieval later.
 
 
-### Exceptions
+# Exceptions
 
 Will throw an exception if field `$name` has not been set.
 
 
-### Notes
+# Notes
 
 Will add error data to class if needed, ready for retrieval with [[hasError()|hasError()]] or [[getErrorList()|getErrorList()]].
