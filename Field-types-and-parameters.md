@@ -48,72 +48,85 @@ $FormData->setFields([
       'type'               => 'number',
       'name'               => '...',   // required if id is not declared
       'label'              => '...',   // required
-      'XXXXX'              => '...',   // optional
+      'decimal'            => '...',   // optional
       'id'                 => '...',   // optional
-      'XXXXX'              => '...',   // optional
-      'XXXXX'              => '...',   // optional
-      'XXXXX'              => '...',   // optional
-      'XXXXX'              => '...',   // optional
-      'XXXXX'              => '...',   // optional      'required'           => '...',   // optional
+      'max'                => '...',   // optional
+      'max_length'         => '...',   // optional
+      'min'                => '...',   // optional
+      'min_length'         => '...',   // optional
+      'placeholder'        => '...',   // optional
+      'required'           => '...',   // optional
+      'required_message'   => '...',   // optional
+      'step'               => '...',   // optional
+      'value'              => '...'    // optional
+   ],
+   
+   // password
+   [
+      'type'               => 'password',
+      'name'               => '...',   // required if id is not declared
+      'label'              => '...',   // required
+      'id'                 => '...',   // optional
+      'max_length'         => '...',   // optional
+      'min_length'         => '...',   // optional
+      'placeholder'        => '...',   // optional
+      'required'           => '...',   // optional
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
    
-   // XXXXX
+   // radio
    [
-      'type'               => 'XXXXX',
+      'type'               => 'radio',
       'name'               => '...',   // required if id is not declared
       'label'              => '...',   // required
-      'XXXXX'              => '...',   // optional
+      'option'             => '...',   // optional
       'id'                 => '...',   // optional
       'required'           => '...',   // optional
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
    
-   // XXXXX
+   // select
    [
-      'type'               => 'XXXXX',
+      'type'               => 'select',
       'name'               => '...',   // required if id is not declared
       'label'              => '...',   // required
-      'XXXXX'              => '...',   // optional
+      'option'             => '...',   // required
       'id'                 => '...',   // optional
+      'max'                => '...',   // optional
+      'min'                => '...',   // optional
+      'multiple'           => '...',   // optional
+      'placeholder'        => '...',   // optional
       'required'           => '...',   // optional
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
    
-   // XXXXX
+   // text
    [
-      'type'               => 'XXXXX',
+      'type'               => 'text',
       'name'               => '...',   // required if id is not declared
       'label'              => '...',   // required
-      'XXXXX'              => '...',   // optional
       'id'                 => '...',   // optional
+      'max_length'         => '...',   // optional
+      'min_length'         => '...',   // optional
+      'placeholder'        => '...',   // optional
       'required'           => '...',   // optional
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
    
-   // XXXXX
+   // textarea
    [
-      'type'               => 'XXXXX',
+      'type'               => 'teaxtarea',
       'name'               => '...',   // required if id is not declared
       'label'              => '...',   // required
-      'XXXXX'              => '...',   // optional
       'id'                 => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'value'              => '...'    // optional
-   ],
-   
-   // XXXXX
-   [
-      'type'               => 'XXXXX',
-      'name'               => '...',   // required if id is not declared
-      'label'              => '...',   // required
+      'max_length'         => '...',   // optional
       'XXXXX'              => '...',   // optional
-      'id'                 => '...',   // optional
+      'XXXXX'              => '...',   // optional
+      'XXXXX'              => '...',   // optional
       'required'           => '...',   // optional
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
