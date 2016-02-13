@@ -23,7 +23,7 @@ A string, the same as `$FormData->getField($name, 'value_clean')`.
 
 # Exceptions
 
-Will throw an exception if field `$name` has not been set.
+None
 
 
 # Notes
