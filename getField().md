@@ -1,4 +1,5 @@
-*v1.0.0*
+*v1.2.0*  
+*v1.0.0* - if not using `$option_id`
 
 ```php
 $FormData->getField($name, $param, $option_id);
