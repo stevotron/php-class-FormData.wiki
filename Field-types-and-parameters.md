@@ -124,12 +124,13 @@ $FormData->setFields([
       'label'              => '...',   // required
       'id'                 => '...',   // optional
       'max_length'         => '...',   // optional
-      'XXXXX'              => '...',   // optional
-      'XXXXX'              => '...',   // optional
-      'XXXXX'              => '...',   // optional
+      'max_nl'             => '...',   // optional
+      'min_length'         => '...',   // optional
+      'placeholder'        => '...',   // optional
       'required'           => '...',   // optional
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
-   ],
+   ]
+
 ]);
 ```
