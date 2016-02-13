@@ -10,6 +10,7 @@
 [[getClean()|getClean()]]  
 [[getErrorList()|getErrorList()]]  
 [[getField()|getField()]]  
+[[getOption()|getOption()]]  
 [[hasError()|hasError()]]  
 [[returnHtml()|returnHtml()]]  
 [[returnHtmlGroup()|returnHtmlGroup()]]  
