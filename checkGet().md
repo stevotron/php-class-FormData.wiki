@@ -3,27 +3,27 @@ $FormData->checkGet();
 ```
 
 
-### Inputs
+# Inputs
 None
 
 
-### Description
+# Description
 
 Iterates through all fields that have been set with [[setField()|setField()]] or [[setFields()|setFields()]] and searches `$_GET` for variables with the same name.
 
 Uses [[checkField()|checkField()]] to perform checks.
 
 
-### Returns
+# Returns
 
 `true` if there were no errors, `false` if errors were found.
 
 
-### Exceptions
+# Exceptions
 
 None
 
 
-### Notes
+# Notes
 
 Any errors and messages are held within the class and can be retrieved using [[hasError()|hasError()]] or [[getErrorList()|getErrorList()]].
