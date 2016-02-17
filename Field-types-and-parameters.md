@@ -50,9 +50,7 @@ $FormData->setFields([
       'label'              => '...',   // required
       'id'                 => '...',   // optional
       'max'                => '...',   // optional
-      'max_length'         => '...',   // optional
       'min'                => '...',   // optional
-      'min_length'         => '...',   // optional
       'placeholder'        => '...',   // optional
       'required'           => '...',   // optional
       'required_message'   => '...',   // optional
