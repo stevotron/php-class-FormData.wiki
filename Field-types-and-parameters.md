@@ -48,7 +48,6 @@ $FormData->setFields([
       'type'               => 'number',
       'name'               => '...',   // required if id is not declared
       'label'              => '...',   // required
-      'decimal'            => '...',   // optional
       'id'                 => '...',   // optional
       'max'                => '...',   // optional
       'max_length'         => '...',   // optional
