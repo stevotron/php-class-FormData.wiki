@@ -11,11 +11,6 @@ The value returned by a checked checkbox. Default is 1.
 The value returned if the checkbox is not checked. Default is NULL.
 
 
-### decimal
-
-Maximum number of decimal places allowed (negative values indicate trailing 0s – e.g. -3 means that 12000 is valid, 12001 is not)
-
-
 ### id
 
 Element’s id attribute
