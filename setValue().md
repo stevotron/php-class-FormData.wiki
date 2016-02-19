@@ -1,0 +1,34 @@
+*v1.3.0*
+
+```php
+$FormData->setValue($name, $value);
+```
+
+
+# Inputs
+
+`$name` *required*
+* The field name to insert into.
+
+`$value` *required*
+* The value to insert.
+
+
+# Description
+
+Sets field parameter `value` for an existing field. `value` may or may not already be set and will be replaced with the new `$value`.
+
+
+# Returns
+
+`true` on success.
+
+
+# Exceptions
+
+Will throw an exception if field `$name ` does not exist.
+
+
+# Notes
+
+`$value` is type cast to `string`.
