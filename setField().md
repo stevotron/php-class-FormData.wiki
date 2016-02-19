@@ -13,7 +13,7 @@ $FormData->setField($parameters);
 
 # Description
 
-Sets field parametters ready for checking against an input, or for HTML output.
+Sets field parameters ready for checking against an input, or for HTML output.
 
 
 # Returns
