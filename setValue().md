@@ -16,7 +16,7 @@ $FormData->setValue($name, $value);
 
 # Description
 
-Sets field parameter `value` for an existing field. `value` may or may not already be set and will be replaced with the new `$value`.
+Sets field parameter `value` for an existing field. An existing `value` may or may not be set and will be replaced with the new `$value`.
 
 
 # Returns
