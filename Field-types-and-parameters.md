@@ -1,26 +1,31 @@
-The following example shows all valid field types that [[setField()|setField()]] will accept and the required and optional parameters that can accompany them. See [[Field parameters|Field-parameters]] for further details on each parameter.
+The following examples show all valid field types that [[setField()|setField()]] will accept along with the full list of parameters that can accompany them. See [[Field parameters|Field-parameters]] for further details on each parameter.
 
-`name` is required for every field although if omitted, `id` will be used if set.
+`type`, `name` and `label` are required for every field. All other parameters are optional except were noted in the code examples below. The `name` parameter determines how the field is referenced by the class. It is also used for the `name` attribute when creating the HTML input. If `id` is set and `name` is not, `name` will be given the same value as `id`.
 
+
+### checkbox
 
 ```php
 $FormData->setFields([
-   
-   // checkbox
    [
       'type'               => 'checkbox',
-      'name'               => '...',   // required if id is not declared
-      'label'              => '...',   // required
-      'checkbox_value'     => '...',   // optional
-      'checkbox_value_alt' => '...',   // optional
-      'id'                 => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'value'              => '...'    // optional
+      'name'               => '...',
+      'label'              => '...',
+      'checkbox_value'     => '...',
+      'checkbox_value_alt' => '...',
+      'id'                 => '...',
+      'required'           => '...',
+      'required_message'   => '...',
+      'value'              => '...'
    ],
-   
-   // email
-   [
+]);
+```
+
+### Email
+
+```php
+$FormData->setFields([
+  [
       'type'               => 'email',
       'name'               => '...',   // required if id is not declared
       'label'              => '...',   // required
@@ -32,8 +37,13 @@ $FormData->setFields([
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
-   
-   // hidden
+]);
+```
+
+### Hidden
+
+```php
+$FormData->setFields([
    [
       'type'               => 'hidden',
       'name'               => '...',   // required if id is not declared
@@ -42,8 +52,13 @@ $FormData->setFields([
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
-   
-   // number
+]);
+```
+
+### Number
+
+```php
+$FormData->setFields([
    [
       'type'               => 'number',
       'name'               => '...',   // required if id is not declared
@@ -57,8 +72,13 @@ $FormData->setFields([
       'step'               => '...',   // optional
       'value'              => '...'    // optional
    ],
-   
-   // password
+]);
+```
+
+### Password
+
+```php
+$FormData->setFields([
    [
       'type'               => 'password',
       'name'               => '...',   // required if id is not declared
@@ -71,8 +91,13 @@ $FormData->setFields([
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
-   
-   // radio
+]);
+```
+
+### Radio
+
+```php
+$FormData->setFields([
    [
       'type'               => 'radio',
       'name'               => '...',   // required if id is not declared
@@ -83,8 +108,13 @@ $FormData->setFields([
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
-   
-   // select
+]);
+```
+
+### Select
+
+```php
+$FormData->setFields([
    [
       'type'               => 'select',
       'name'               => '...',   // required if id is not declared
@@ -99,8 +129,13 @@ $FormData->setFields([
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
-   
-   // text
+]);
+```
+
+### Text
+
+```php
+$FormData->setFields([
    [
       'type'               => 'text',
       'name'               => '...',   // required if id is not declared
@@ -113,8 +148,13 @@ $FormData->setFields([
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ],
-   
-   // textarea
+]);
+```
+
+### Textarea
+
+```php
+$FormData->setFields([
    [
       'type'               => 'teaxtarea',
       'name'               => '...',   // required if id is not declared
@@ -128,6 +168,5 @@ $FormData->setFields([
       'required_message'   => '...',   // optional
       'value'              => '...'    // optional
    ]
-
 ]);
 ```
