@@ -1,4 +1,4 @@
-The following examples show all valid field types that [[setField()|setField()]] and [[setFields()|setFields()]] will accept along with the full list of parameters that can accompany them. See [[Field parameters|Field-parameters]] for further details on each parameter.
+The following examples show all valid field types that [[setField()|setField()]] and [[setFields()|setFields()]] will accept, along with the full list of parameters that can accompany them. See [[Field parameters|Field-parameters]] for further details on each parameter.
 
 `type`, `name` and `label` are required for every field. All other parameters are optional except where noted in the code examples below. The `name` parameter determines how the field is referenced by the class. It is also used for the `name` attribute when creating the HTML input. If `id` is set and `name` is not, `name` will be given the same value as `id`.
 
