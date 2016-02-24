@@ -25,17 +25,17 @@ $FormData->setFields([
 
 ```php
 $FormData->setFields([
-  [
+   [
       'type'               => 'email',
-      'name'               => '...',   // required if id is not declared
-      'label'              => '...',   // required
-      'id'                 => '...',   // optional
-      'max_length'         => '...',   // optional
-      'min_length'         => '...',   // optional
-      'placeholder'        => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'value'              => '...'    // optional
+      'name'               => '...',
+      'label'              => '...',
+      'id'                 => '...',
+      'max_length'         => '...',
+      'min_length'         => '...',
+      'placeholder'        => '...',
+      'required'           => '...',
+      'required_message'   => '...',
+      'value'              => '...'
    ],
 ]);
 ```
@@ -46,11 +46,11 @@ $FormData->setFields([
 $FormData->setFields([
    [
       'type'               => 'hidden',
-      'name'               => '...',   // required if id is not declared
-      'id'                 => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'value'              => '...'    // optional
+      'name'               => '...',
+      'id'                 => '...',
+      'required'           => '...',
+      'required_message'   => '...',
+      'value'              => '...'
    ],
 ]);
 ```
@@ -61,16 +61,16 @@ $FormData->setFields([
 $FormData->setFields([
    [
       'type'               => 'number',
-      'name'               => '...',   // required if id is not declared
-      'label'              => '...',   // required
-      'id'                 => '...',   // optional
-      'max'                => '...',   // optional
-      'min'                => '...',   // optional
-      'placeholder'        => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'step'               => '...',   // optional
-      'value'              => '...'    // optional
+      'name'               => '...',
+      'label'              => '...',
+      'id'                 => '...',
+      'max'                => '...',
+      'min'                => '...',
+      'placeholder'        => '...',
+      'required'           => '...',
+      'required_message'   => '...',
+      'step'               => '...',
+      'value'              => '...'
    ],
 ]);
 ```
@@ -81,15 +81,15 @@ $FormData->setFields([
 $FormData->setFields([
    [
       'type'               => 'password',
-      'name'               => '...',   // required if id is not declared
-      'label'              => '...',   // required
-      'id'                 => '...',   // optional
-      'max_length'         => '...',   // optional
-      'min_length'         => '...',   // optional
-      'placeholder'        => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'value'              => '...'    // optional
+      'name'               => '...',
+      'label'              => '...',
+      'id'                 => '...',
+      'max_length'         => '...',
+      'min_length'         => '...',
+      'placeholder'        => '...',
+      'required'           => '...',
+      'required_message'   => '...',
+      'value'              => '...'
    ],
 ]);
 ```
@@ -100,13 +100,13 @@ $FormData->setFields([
 $FormData->setFields([
    [
       'type'               => 'radio',
-      'name'               => '...',   // required if id is not declared
-      'label'              => '...',   // required
-      'option'             => '...',   // optional
-      'id'                 => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'value'              => '...'    // optional
+      'name'               => '...',
+      'label'              => '...',
+      'option'             => '...', // optional
+      'id'                 => '...',
+      'required'           => '...',
+      'required_message'   => '...',
+      'value'              => '...'
    ],
 ]);
 ```
@@ -117,17 +117,17 @@ $FormData->setFields([
 $FormData->setFields([
    [
       'type'               => 'select',
-      'name'               => '...',   // required if id is not declared
-      'label'              => '...',   // required
-      'option'             => '...',   // required
-      'id'                 => '...',   // optional
-      'max'                => '...',   // optional
-      'min'                => '...',   // optional
-      'multiple'           => '...',   // optional
-      'placeholder'        => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'value'              => '...'    // optional
+      'name'               => '...',
+      'label'              => '...',
+      'option'             => '...', // required
+      'id'                 => '...',
+      'max'                => '...',
+      'min'                => '...',
+      'multiple'           => '...',
+      'placeholder'        => '...',
+      'required'           => '...',
+      'required_message'   => '...',
+      'value'              => '...'
    ],
 ]);
 ```
@@ -138,15 +138,15 @@ $FormData->setFields([
 $FormData->setFields([
    [
       'type'               => 'text',
-      'name'               => '...',   // required if id is not declared
-      'label'              => '...',   // required
-      'id'                 => '...',   // optional
-      'max_length'         => '...',   // optional
-      'min_length'         => '...',   // optional
-      'placeholder'        => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'value'              => '...'    // optional
+      'name'               => '...',
+      'label'              => '...',
+      'id'                 => '...',
+      'max_length'         => '...',
+      'min_length'         => '...',
+      'placeholder'        => '...',
+      'required'           => '...',
+      'required_message'   => '...',
+      'value'              => '...'
    ],
 ]);
 ```
@@ -157,16 +157,16 @@ $FormData->setFields([
 $FormData->setFields([
    [
       'type'               => 'teaxtarea',
-      'name'               => '...',   // required if id is not declared
-      'label'              => '...',   // required
-      'id'                 => '...',   // optional
-      'max_length'         => '...',   // optional
-      'max_nl'             => '...',   // optional
-      'min_length'         => '...',   // optional
-      'placeholder'        => '...',   // optional
-      'required'           => '...',   // optional
-      'required_message'   => '...',   // optional
-      'value'              => '...'    // optional
-   ]
+      'name'               => '...',
+      'label'              => '...',
+      'id'                 => '...',
+      'max_length'         => '...',
+      'max_nl'             => '...',
+      'min_length'         => '...',
+      'placeholder'        => '...',
+      'required'           => '...',
+      'required_message'   => '...',
+      'value'              => '...'
+   ],
 ]);
 ```
