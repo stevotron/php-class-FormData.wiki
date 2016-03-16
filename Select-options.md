@@ -5,7 +5,7 @@ This example demostrates two ways of declaring select options and is included in
 /*
  * Two ways to declare select options.
  *
- * Do not mix the two methods as unexpected results can occur.
+ * Do not mix the two methods within the same field.
  */
 
 
