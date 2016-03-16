@@ -16,7 +16,7 @@ $FormData->setFields([
       'id'                 => '...',
       'required'           => '...',
       'required_message'   => '...',
-      'value'              => '...'
+      'value'              => '...',
    ],
 ]);
 ```
@@ -35,7 +35,7 @@ $FormData->setFields([
       'placeholder'        => '...',
       'required'           => '...',
       'required_message'   => '...',
-      'value'              => '...'
+      'value'              => '...',
    ],
 ]);
 ```
@@ -50,7 +50,7 @@ $FormData->setFields([
       'id'                 => '...',
       'required'           => '...',
       'required_message'   => '...',
-      'value'              => '...'
+      'value'              => '...',
    ],
 ]);
 ```
@@ -70,7 +70,7 @@ $FormData->setFields([
       'required'           => '...',
       'required_message'   => '...',
       'step'               => '...',
-      'value'              => '...'
+      'value'              => '...',
    ],
 ]);
 ```
@@ -89,7 +89,7 @@ $FormData->setFields([
       'placeholder'        => '...',
       'required'           => '...',
       'required_message'   => '...',
-      'value'              => '...'
+      'value'              => '...',
    ],
 ]);
 ```
@@ -106,7 +106,7 @@ $FormData->setFields([
       'id'                 => '...',
       'required'           => '...',
       'required_message'   => '...',
-      'value'              => '...'
+      'value'              => '...',
    ],
 ]);
 ```
@@ -119,7 +119,7 @@ $FormData->setFields([
       'type'               => 'select',
       'name'               => '...',
       'label'              => '...',
-      'option'             => '...', // required
+      'option'             => [], // required
       'id'                 => '...',
       'max'                => '...',
       'min'                => '...',
@@ -127,7 +127,7 @@ $FormData->setFields([
       'placeholder'        => '...',
       'required'           => '...',
       'required_message'   => '...',
-      'value'              => '...'
+      'value'              => '...',
    ],
 ]);
 ```
@@ -146,7 +146,7 @@ $FormData->setFields([
       'placeholder'        => '...',
       'required'           => '...',
       'required_message'   => '...',
-      'value'              => '...'
+      'value'              => '...',
    ],
 ]);
 ```
@@ -166,7 +166,7 @@ $FormData->setFields([
       'placeholder'        => '...',
       'required'           => '...',
       'required_message'   => '...',
-      'value'              => '...'
+      'value'              => '...',
    ],
 ]);
 ```
