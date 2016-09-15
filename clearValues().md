@@ -27,4 +27,6 @@ None.
 
 # Notes
 
+This method also clears the parameter `value_clean`.
+
 Unsetting individual values can be achieved with [[setValue()|setValue()]].
