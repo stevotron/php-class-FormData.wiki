@@ -7,6 +7,7 @@
 [[checkField()|checkField()]]  
 [[checkGet()|checkGet()]]  
 [[checkPost()|checkPost()]]  
+[[clearValues()|clearValues()]]  
 [[getClean()|getClean()]]  
 [[getErrorList()|getErrorList()]]  
 [[getField()|getField()]]  
