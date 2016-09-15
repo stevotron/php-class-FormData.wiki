@@ -156,7 +156,7 @@ $FormData->setFields([
 ```php
 $FormData->setFields([
    [
-      'type'               => 'teaxtarea',
+      'type'               => 'textarea',
       'name'               => '...',
       'label'              => '...',
       'id'                 => '...',
