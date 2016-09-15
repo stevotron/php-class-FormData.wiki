@@ -33,4 +33,6 @@ Will throw an exception if field `$name ` does not exist.
 
 `$value` is type cast to `string`.
 
+Using [[setValue()|setValue()]] does not affect the field parameter `value_clean`.
+
 If unsetting values you can use [[clearValues()|clearValues()]] to clear all values.
