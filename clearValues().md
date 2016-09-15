@@ -7,7 +7,7 @@ $FormData->clearValues();
 
 # Inputs
 
-none
+None.
 
 
 # Description
@@ -17,9 +17,14 @@ Clears values for all form fields.
 
 # Returns
 
-`null`.
+`null`
 
 
 # Exceptions
 
-none.
+None.
+
+
+# Notes
+
+Unsetting individual values can be achieved with [[setValue()|setValue()]].
