@@ -32,3 +32,5 @@ Will throw an exception if field `$name ` does not exist.
 # Notes
 
 `$value` is type cast to `string`.
+
+If unsetting values you can use clearValues() to clear all values.
