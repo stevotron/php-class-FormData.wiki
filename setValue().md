@@ -33,4 +33,4 @@ Will throw an exception if field `$name ` does not exist.
 
 `$value` is type cast to `string`.
 
-If unsetting values you can use clearValues() to clear all values.
+If unsetting values you can use [[clearValues()|clearValues()]] to clear all values.
