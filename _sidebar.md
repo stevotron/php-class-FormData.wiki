@@ -12,6 +12,7 @@
 [[getErrorList()|getErrorList()]]  
 [[getField()|getField()]]  
 [[getOption()|getOption()]]  
+[[hasChanged()|hasChanged()]]  
 [[hasError()|hasError()]]  
 [[returnHtml()|returnHtml()]]  
 [[returnHtmlGroup()|returnHtmlGroup()]]  
